@@ -1,0 +1,5 @@
+{
+    "prettier.configPath": "html",
+    "prettier.bracketSameLine": true,
+    "prettier.insertPragma": true
+}
